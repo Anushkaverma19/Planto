@@ -1,10 +1,12 @@
+/* GLASS BASE STYLE */
+
 .glass {
   /* BASE GLASS */
   background: rgba(255, 255, 255, 0.12);
 
   /* REAL GLASS BLUR */
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 
   /* BORDER */
   border: 1px solid rgba(255, 255, 255, 0.25);
@@ -14,15 +16,44 @@
     0 8px 32px rgba(0, 0, 0, 0.25),
     inset 0 1px 1px rgba(255, 255, 255, 0.2);
 
-  /* COMMON ROUND CORNERS */
+  /* ROUND CORNERS */
   border-radius: 30px;
 
   /* TEXT */
   color: white;
 
-  /* SMOOTH */
+  /* SMOOTH TRANSITION */
   transition: all 0.3s ease;
 
   /* SAFETY */
-  overflow:visible;
+  overflow: visible;
+}
+
+/* =========================
+   RESPONSIVE IMPROVEMENTS
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .glass {
+    border-radius: 25px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .glass {
+    border-radius: 20px;
+
+    /* reduce blur for performance */
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    /* softer shadow on mobile */
+    box-shadow:
+      0 6px 20px rgba(0, 0, 0, 0.2),
+      inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  }
 }

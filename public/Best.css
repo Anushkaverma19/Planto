@@ -1,3 +1,5 @@
+/* BEST SECTION */
+
 .best-section {
   color: white;
   background-color: #171f12;
@@ -7,6 +9,8 @@
   position: relative;
 }
 
+/* CARD */
+
 .best-card {
   background: linear-gradient(
     135deg,
@@ -14,14 +18,22 @@
     rgba(255, 255, 255, 0.08) 44%,
     rgba(255, 255, 255, 0.05) 100%
   );
+
   border-radius: 50px;
   height: 380px;
   overflow: visible;
 }
 
+/* IMAGE CONTAINER */
+
 .best-image-container {
   height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
+
+/* IMAGE */
 
 .best-image {
   width: 100%;
@@ -29,6 +41,8 @@
   object-fit: contain;
   transform: translateY(-40px);
 }
+
+/* CONTROLS */
 
 .best-controls {
   display: flex;
@@ -41,6 +55,8 @@
   margin: 0;
   font-size: 22px;
 }
+
+/* DOTS */
 
 .best-dots {
   position: absolute;
@@ -55,4 +71,57 @@
 
 .best-dots svg {
   font-size: 32px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .best-card {
+    height: 320px;
+    border-radius: 40px;
+  }
+
+  .best-image {
+    max-width: 400px;
+    transform: translateY(-30px);
+  }
+
+  .best-count {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .best-card {
+    height: auto;
+    padding: 20px;
+    border-radius: 30px;
+  }
+
+  .best-image {
+    max-width: 280px;
+    transform: none;
+  }
+
+  .best-controls {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .best-count {
+    font-size: 16px;
+  }
+
+  .best-dots {
+    bottom: -30px;
+  }
+
+  .best-dots svg {
+    font-size: 26px;
+  }
 }

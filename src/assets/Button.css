@@ -1,8 +1,13 @@
+/* HEADING WRAPPER */
+
 .heading-wrapper {
   display: flex;
   justify-content: center;
   margin-bottom: 50px;
 }
+
+/* COMMON BUTTON */
+
 .common-btn {
   position: relative;
 
@@ -20,9 +25,15 @@
   border: none;
 
   border-radius: 50px;
+
+  cursor: pointer;
+  text-align: center;
+
+  transition: 0.3s ease;
 }
 
-/* TOP RIGHT */
+/* TOP RIGHT DECOR */
+
 .common-btn::before {
   content: "";
 
@@ -42,7 +53,8 @@
   filter: drop-shadow(0 0 6px #55B000);
 }
 
-/* BOTTOM LEFT */
+/* BOTTOM LEFT DECOR */
+
 .common-btn::after {
   content: "";
 
@@ -60,4 +72,40 @@
   border-bottom-left-radius: 30px;
 
   filter: drop-shadow(0 0 6px #55B000);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .common-btn {
+    font-size: 18px;
+    padding: 10px 32px;
+  }
+
+  .heading-wrapper {
+    margin-bottom: 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .heading-wrapper {
+    margin-bottom: 30px;
+    padding: 0 10px;
+  }
+
+  .common-btn {
+    font-size: 16px;
+    padding: 10px 24px;
+    width: auto;
+  }
+
+  .common-btn::before,
+  .common-btn::after {
+    width: 25px;
+    height: 25px;
+  }
 }

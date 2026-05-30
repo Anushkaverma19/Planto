@@ -1,11 +1,8 @@
-
 /* RIGHT IMAGE AREA */
 
 .right-image-area {
   position: relative;
-
   transform: translateY(-25%);
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -14,47 +11,35 @@
 /* RIGHT IMAGE */
 
 .right-plant-img {
-  width: 480px;      /* 👈 reduced size */
-
+  width: 480px;
   position: absolute;
-
-  right: 60px;      /* 👈 adjust */
-
-  top: -10px;        /* 👈 little upper */
-
+  right: 60px;
+  top: -10px;
   object-fit: contain;
-
   transform: translateY(-1%);
-
 }
 
 /* CONTENT */
 
 .content-area {
   padding: 20px 40px;
-
   position: relative;
-
   z-index: 2;
 }
 
 .product-title {
   font-size: 30px;
-
   margin-bottom: 15px;
 }
 
 .product-description {
   line-height: 1.8;
-
   margin-bottom: 20px;
-
   color: #e5e5e5;
 }
 
 .product-price {
   font-size: 18px;
-
   margin-bottom: 10px;
 }
 
@@ -62,9 +47,7 @@
 
 .button-area {
   display: flex;
-
   align-items: center;
-
   gap: 30px;
 }
 
@@ -72,15 +55,10 @@
 
 .explore-btn {
   padding: 12px 30px;
-
   border: none;
-
   border-radius: 50px;
-
   background: white;
-
   color: black;
-
   font-weight: 600;
 }
 
@@ -89,7 +67,6 @@
 .lock-circle {
   width: 55px;
   height: 55px;
-
   border-radius: 50%;
 
   display: flex;
@@ -97,10 +74,79 @@
   align-items: center;
 
   background: rgba(255,255,255,0.15);
-
   border: 1px solid rgba(255,255,255,0.2);
 
   font-size: 22px;
-
   color: white;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .right-plant-img {
+    width: 360px;
+    right: 20px;
+    top: 0;
+  }
+
+  .product-title {
+    font-size: 26px;
+  }
+
+  .product-price {
+    font-size: 16px;
+  }
+
+  .content-area {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .right-image-area {
+    transform: none;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right-plant-img {
+    position: relative;
+    width: 80%;
+    right: 0;
+    top: 0;
+    transform: none;
+    margin: 0 auto 20px auto;
+  }
+
+  .content-area {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .product-title {
+    font-size: 22px;
+  }
+
+  .product-description {
+    font-size: 14px;
+  }
+
+  .product-price {
+    font-size: 16px;
+  }
+
+  .button-area {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .lock-circle {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
 }

@@ -18,24 +18,18 @@ function Navbar() {
   };
 
   const handleScroll = (id) => {
-    navigate("/"); // always stay on home page first
-
-    setTimeout(() => {
-      scrollToSection(id);
-    }, 100);
+    navigate("/");
+    setTimeout(() => scrollToSection(id), 100);
   };
 
   return (
     <nav
       className="navbar navbar-expand-lg"
-      style={{
-        backgroundColor: "#171f12",
-        padding: "15px 40px",
-      }}
+      style={{ backgroundColor: "#171f12", padding: "15px 40px" }}
     >
       <div className="container-fluid">
 
-        {/* LOGO */}
+        {/* LEFT: LOGO */}
         <Link
           to="/"
           className="navbar-brand d-flex align-items-center gap-2 text-white text-decoration-none"
@@ -43,18 +37,36 @@ function Navbar() {
           <img
             src={logo}
             alt="logo"
-            style={{
-              width: "35px",
-              height: "35px",
-              objectFit: "contain",
-            }}
+            style={{ width: "35px", height: "35px", objectFit: "contain" }}
           />
           <span style={{ fontWeight: "600" }}>Planto.</span>
         </Link>
 
-        {/* MENU */}
-        <div className="mx-auto">
-          <ul className="navbar-nav d-flex flex-row gap-4">
+        {/* RIGHT SIDE (ICON + TOGGLER WRAPPER) */}
+        <div className="d-flex align-items-center gap-3">
+
+          {/* ICONS */}
+          <div className="d-flex align-items-center gap-4 text-white">
+            <SearchIcon />
+            <ShoppingBagOutlinedIcon />
+          </div>
+
+          {/* TOGGLER (NOW RHS) */}
+          <button
+            className="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <MenuIcon />
+          </button>
+
+        </div>
+
+        {/* COLLAPSIBLE MENU */}
+        <div className="collapse navbar-collapse" id="navbarNav">
+
+          <ul className="navbar-nav mx-auto d-flex gap-4">
 
             <li className="nav-item">
               <Link className="nav-link text-white" to="/">
@@ -62,7 +74,6 @@ function Navbar() {
               </Link>
             </li>
 
-            {/* 🔥 FIXED PLANTS CLICK */}
             <li className="nav-item">
               <span
                 className="nav-link text-white"
@@ -94,13 +105,7 @@ function Navbar() {
             </li>
 
           </ul>
-        </div>
 
-        {/* ICONS */}
-        <div className="d-flex align-items-center gap-4 text-white">
-          <SearchIcon />
-          <ShoppingBagOutlinedIcon />
-          <MenuIcon />
         </div>
 
       </div>
