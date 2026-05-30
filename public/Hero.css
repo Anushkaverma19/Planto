@@ -249,11 +249,15 @@
     margin-bottom: 20px;
   }
 
+ @media (max-width: 600px) {
+
   .plant-card {
     width: 100%;
     max-width: 300px;
     margin: auto;
   }
+
+}
 
   .plant-image {
     width: 220px;
