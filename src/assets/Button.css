@@ -1,0 +1,63 @@
+.heading-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+.common-btn {
+  position: relative;
+
+  display: inline-block;
+
+  padding: 12px 40px;
+
+  color: white;
+
+  font-size: 22px;
+  font-weight: 600;
+
+  background: transparent;
+
+  border: none;
+
+  border-radius: 50px;
+}
+
+/* TOP RIGHT */
+.common-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: -2px;
+  right: -2px;
+
+  width: 35px;
+  height: 35px;
+
+  border-top: 4px solid #55B000;
+  border-right: 4px solid rgba(255,255,255,0.25);
+
+  border-top-right-radius: 30px;
+
+  filter: drop-shadow(0 0 6px #55B000);
+}
+
+/* BOTTOM LEFT */
+.common-btn::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -2px;
+  left: -2px;
+
+  width: 35px;
+  height: 35px;
+
+  border-bottom: 4px solid #50790B;
+  border-left: 4px solid rgba(255,255,255,0.25);
+
+  border-bottom-left-radius: 30px;
+
+  filter: drop-shadow(0 0 6px #55B000);
+}

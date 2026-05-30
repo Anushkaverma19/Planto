@@ -1,0 +1,102 @@
+
+
+/* IMAGE */
+
+.left-plant-img {
+  width: 400px;
+
+  position: absolute;
+
+  left: 90px;
+
+  transform: translateY(-25%);
+
+  object-fit: contain;
+
+  z-index: 2;
+}
+
+/* LEFT IMAGE COLUMN */
+
+.col-6.text-center {
+  position: relative;
+
+  min-height: 300px;
+}
+
+/* CONTENT */
+
+.content-area {
+  padding: 20px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+.product-title {
+  font-size: 50px;
+
+  margin-bottom: 20px;
+}
+
+.product-description {
+  line-height: 1.8;
+
+  margin-bottom: 20px;
+
+  color: #e5e5e5;
+}
+
+.product-price {
+  font-size: 28px;
+
+  margin-bottom: 30px;
+}
+
+/* BUTTON AREA */
+
+.button-area {
+  display: flex;
+
+  align-items: center;
+
+  gap: 30px;
+}
+
+/* BUTTON */
+
+.explore-btn {
+  padding: 12px 30px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: white;
+
+  color: black;
+
+  font-weight: 600;
+}
+
+/* LOCK */
+
+.lock-circle {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255,255,255,0.15);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  font-size: 22px;
+
+  color: white;
+}

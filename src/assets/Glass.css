@@ -1,0 +1,28 @@
+.glass {
+  /* BASE GLASS */
+  background: rgba(255, 255, 255, 0.12);
+
+  /* REAL GLASS BLUR */
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+
+  /* BORDER */
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  /* SHADOW */
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+
+  /* COMMON ROUND CORNERS */
+  border-radius: 30px;
+
+  /* TEXT */
+  color: white;
+
+  /* SMOOTH */
+  transition: all 0.3s ease;
+
+  /* SAFETY */
+  overflow:visible;
+}

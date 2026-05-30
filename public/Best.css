@@ -1,0 +1,58 @@
+.best-section {
+  color: white;
+  background-color: #171f12;
+}
+
+.best-wrapper {
+  position: relative;
+}
+
+.best-card {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(255, 255, 255, 0.08) 44%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  border-radius: 50px;
+  height: 380px;
+  overflow: visible;
+}
+
+.best-image-container {
+  height: 100%;
+}
+
+.best-image {
+  width: 100%;
+  max-width: 520px;
+  object-fit: contain;
+  transform: translateY(-40px);
+}
+
+.best-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.best-count {
+  margin: 0;
+  font-size: 22px;
+}
+
+.best-dots {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.best-dots svg {
+  font-size: 32px;
+}
